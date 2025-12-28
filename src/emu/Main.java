@@ -18,6 +18,7 @@ public class Main extends Thread
     {
         while(true)
         {
+            chip8.setKeyBuffer(frame.getKeyBuffer());
             chip8.run();
             if(chip8.needsRedraw())
             {
@@ -26,7 +27,7 @@ public class Main extends Thread
             }
             try
             {
-                Thread.sleep(16);
+                Thread.sleep(8);
             }
             catch(InterruptedException e)
             {
